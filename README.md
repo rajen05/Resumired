@@ -2,14 +2,24 @@
 ### **Build an ATS-Friendly Resume in Minutes. Get Hired Faster.**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge&logo=vercel)](https://resumired.vercel.app/)
-[![React](https://img.shields.io/badge/React-18-61dafb?style=for-the-badge&logo=react)](https://reactjs.org/)
+[![React](https://img.shields.io/badge/React-19-61dafb?style=for-the-badge&logo=react)](https://reactjs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](./LICENSE)
 
 ---
 
+## 📸 Screenshots
+
+![Resume editor with live preview](docs/screenshots/builder.png)
+
+| Home | Templates |
+|---|---|
+| ![Home page](docs/screenshots/home.png) | ![Template gallery](docs/screenshots/templates.png) |
+
+---
+
 ## 💡 The Problem
-75% of resumes are rejected by Applicant Tracking Systems (ATS) before they are ever seen by a human recruiter. Complex formatting, graphics, and unreadable layouts are the silent career killers.
+Most companies screen applications through an Applicant Tracking System (ATS) before a recruiter reads them. Multi-column layouts, graphics and unusual formatting can scramble how an ATS reads a resume, so good experience gets lost.
 
 ## ✨ The Solution: Resumired
 **Resumired** is a modern, privacy-first resume builder designed to solve this problem. It helps job seekers create professional, parseable resumes that pass the bots and impress the recruiters.
@@ -38,9 +48,9 @@ Instead of relying on a heavy backend server to process files, I implemented a c
 - **Regex Pattern Matching**: Custom algorithms identify sections (Experience, Education, Skills) based on common keywords and document structure.
 
 ### **2. Modern React Architecture**
-- **Framework**: Built with **React 18** and **Vite** for sub-second load times.
+- **Framework**: Built with **React 19** and **Vite** for sub-second load times.
 - **State Management**: Leverages **Zustand** for a centralized, high-performance store that handles complex nested objects (resume data) without unnecessary re-renders.
-- **Routing**: Implemented **React Router v6** with SPA (Single Page Application) routing, fully optimized for Vercel deployment.
+- **Routing**: Implemented **React Router v7** with SPA (Single Page Application) routing, fully optimized for Vercel deployment.
 
 ### **3. PDF & DOCX Generation**
 - **PDF**: Uses `html2canvas` and `jspdf` to render the DOM into a pixel-perfect PDF document.
